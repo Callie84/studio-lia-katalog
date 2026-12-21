@@ -1,0 +1,310 @@
+[
+  {
+    "id": "sl1-text-wow",
+    "art": "sticker",
+    "name": "Schrift: WOW",
+    "datei": "sticker/text-wow.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-omg",
+    "art": "sticker",
+    "name": "Schrift: OMG",
+    "datei": "sticker/text-omg.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-lol",
+    "art": "sticker",
+    "name": "Schrift: LOL",
+    "datei": "sticker/text-lol.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-yeah",
+    "art": "sticker",
+    "name": "Schrift: YEAH!",
+    "datei": "sticker/text-yeah.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-cool",
+    "art": "sticker",
+    "name": "Schrift: COOL",
+    "datei": "sticker/text-cool.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-super",
+    "art": "sticker",
+    "name": "Schrift: SUPER",
+    "datei": "sticker/text-super.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-boom",
+    "art": "sticker",
+    "name": "Schrift: BOOM!",
+    "datei": "sticker/text-boom.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-haha",
+    "art": "sticker",
+    "name": "Schrift: HAHA",
+    "datei": "sticker/text-haha.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-hallo",
+    "art": "sticker",
+    "name": "Schrift: Hallo",
+    "datei": "sticker/text-hallo.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-danke",
+    "art": "sticker",
+    "name": "Schrift: Danke",
+    "datei": "sticker/text-danke.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-neu",
+    "art": "sticker",
+    "name": "Schrift: NEU",
+    "datei": "sticker/text-neu.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-ende",
+    "art": "sticker",
+    "name": "Schrift: ENDE",
+    "datei": "sticker/text-ende.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-like",
+    "art": "sticker",
+    "name": "Schrift: Like",
+    "datei": "sticker/text-like.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-liebe",
+    "art": "sticker",
+    "name": "Schrift: Liebe",
+    "datei": "sticker/text-liebe.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-party",
+    "art": "sticker",
+    "name": "Schrift: Party",
+    "datei": "sticker/text-party.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-text-hi",
+    "art": "sticker",
+    "name": "Schrift: Hi!",
+    "datei": "sticker/text-hi.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-blase-rund",
+    "art": "sticker",
+    "name": "Sprechblase",
+    "datei": "sticker/blase-rund.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-blase-gedanke",
+    "art": "sticker",
+    "name": "Gedankenblase",
+    "datei": "sticker/blase-gedanke.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-blase-ruf",
+    "art": "sticker",
+    "name": "Ruf-Blase",
+    "datei": "sticker/blase-ruf.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-pfeil-rosa",
+    "art": "sticker",
+    "name": "Pfeil rosa",
+    "datei": "sticker/pfeil-rosa.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-bogenpfeil-rosa",
+    "art": "sticker",
+    "name": "Bogenpfeil rosa",
+    "datei": "sticker/bogenpfeil-rosa.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-pfeil-gelb",
+    "art": "sticker",
+    "name": "Pfeil gelb",
+    "datei": "sticker/pfeil-gelb.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-bogenpfeil-gelb",
+    "art": "sticker",
+    "name": "Bogenpfeil gelb",
+    "datei": "sticker/bogenpfeil-gelb.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-pfeil-tuerkis",
+    "art": "sticker",
+    "name": "Pfeil tuerkis",
+    "datei": "sticker/pfeil-tuerkis.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-bogenpfeil-tuerkis",
+    "art": "sticker",
+    "name": "Bogenpfeil tuerkis",
+    "datei": "sticker/bogenpfeil-tuerkis.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-herz-rosa",
+    "art": "sticker",
+    "name": "Herz rosa",
+    "datei": "sticker/herz-rosa.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-herz-rot",
+    "art": "sticker",
+    "name": "Herz rot",
+    "datei": "sticker/herz-rot.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-herz-lila",
+    "art": "sticker",
+    "name": "Herz lila",
+    "datei": "sticker/herz-lila.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-stern-gelb",
+    "art": "sticker",
+    "name": "Stern gelb",
+    "datei": "sticker/stern-gelb.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-stern-rosa",
+    "art": "sticker",
+    "name": "Stern rosa",
+    "datei": "sticker/stern-rosa.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-glitzer",
+    "art": "sticker",
+    "name": "Glitzer",
+    "datei": "sticker/glitzer.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-krone",
+    "art": "sticker",
+    "name": "Krone",
+    "datei": "sticker/krone.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-blitz",
+    "art": "sticker",
+    "name": "Blitz",
+    "datei": "sticker/blitz.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-regenbogen",
+    "art": "sticker",
+    "name": "Regenbogen",
+    "datei": "sticker/regenbogen.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-noten",
+    "art": "sticker",
+    "name": "Musiknoten",
+    "datei": "sticker/noten.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-haken",
+    "art": "sticker",
+    "name": "Haken",
+    "datei": "sticker/haken.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-kreuz",
+    "art": "sticker",
+    "name": "Kreuz",
+    "datei": "sticker/kreuz.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-zahl-1",
+    "art": "sticker",
+    "name": "Platz 1",
+    "datei": "sticker/zahl-1.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-zahl-2",
+    "art": "sticker",
+    "name": "Platz 2",
+    "datei": "sticker/zahl-2.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-zahl-3",
+    "art": "sticker",
+    "name": "Platz 3",
+    "datei": "sticker/zahl-3.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-rahmen-rosa",
+    "art": "sticker",
+    "name": "Rahmen rosa",
+    "datei": "sticker/rahmen-rosa.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-rahmen-tuerkis",
+    "art": "sticker",
+    "name": "Rahmen türkis",
+    "datei": "sticker/rahmen-tuerkis.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-brille",
+    "art": "sticker",
+    "name": "Coole Brille",
+    "datei": "sticker/brille.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl1-konfetti",
+    "art": "sticker",
+    "name": "Konfetti",
+    "datei": "sticker/konfetti.png",
+    "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  }
+]
