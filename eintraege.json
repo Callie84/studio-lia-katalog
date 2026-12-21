@@ -306,5 +306,133 @@
     "name": "Konfetti",
     "datei": "sticker/konfetti.png",
     "lizenz": "Selbst gezeichnet für Studio Lia, frei nutzbar"
+  },
+  {
+    "id": "sl2-schrift-shrikhand",
+    "art": "schrift",
+    "name": "Schwungvoll",
+    "datei": "schrift/Shrikhand-Regular.ttf",
+    "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/shrikhand-OFL.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/ofl/shrikhand"
+  },
+  {
+    "id": "sl2-schrift-satisfy",
+    "art": "schrift",
+    "name": "Satisfy (Schreibschrift)",
+    "datei": "schrift/Satisfy-Regular.ttf",
+    "lizenz": "Apache License 2.0 (schrift/lizenzen/satisfy-LICENSE.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/apache/satisfy"
+  },
+  {
+    "id": "sl2-schrift-sacramento",
+    "art": "schrift",
+    "name": "Sacramento (fein)",
+    "datei": "schrift/Sacramento-Regular.ttf",
+    "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/sacramento-OFL.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/ofl/sacramento"
+  },
+  {
+    "id": "sl2-schrift-bungee",
+    "art": "schrift",
+    "name": "Bungee (Schild)",
+    "datei": "schrift/Bungee-Regular.ttf",
+    "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/bungee-OFL.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/ofl/bungee"
+  },
+  {
+    "id": "sl2-schrift-blackopsone",
+    "art": "schrift",
+    "name": "Schablone",
+    "datei": "schrift/BlackOpsOne-Regular.ttf",
+    "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/blackopsone-OFL.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/ofl/blackopsone"
+  },
+  {
+    "id": "sl2-schrift-kalam",
+    "art": "schrift",
+    "name": "Kalam (Handschrift)",
+    "datei": "schrift/Kalam-Bold.ttf",
+    "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/kalam-OFL.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/ofl/kalam"
+  },
+  {
+    "id": "sl2-schrift-gloriahallelujah",
+    "art": "schrift",
+    "name": "Kritzel",
+    "datei": "schrift/GloriaHallelujah.ttf",
+    "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/gloriahallelujah-OFL.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/ofl/gloriahallelujah"
+  },
+  {
+    "id": "sl2-schrift-specialelite",
+    "art": "schrift",
+    "name": "Alte Schreibmaschine",
+    "datei": "schrift/SpecialElite-Regular.ttf",
+    "lizenz": "Apache License 2.0 (schrift/lizenzen/specialelite-LICENSE.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/apache/specialelite"
+  },
+  {
+    "id": "sl2-schrift-titanone",
+    "art": "schrift",
+    "name": "Titan (rund fett)",
+    "datei": "schrift/TitanOne-Regular.ttf",
+    "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/titanone-OFL.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/ofl/titanone"
+  },
+  {
+    "id": "sl2-schrift-audiowide",
+    "art": "schrift",
+    "name": "Zukunft",
+    "datei": "schrift/Audiowide-Regular.ttf",
+    "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/audiowide-OFL.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/ofl/audiowide"
+  },
+  {
+    "id": "sl2-schrift-rye",
+    "art": "schrift",
+    "name": "Wilder Westen",
+    "datei": "schrift/Rye-Regular.ttf",
+    "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/rye-OFL.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/ofl/rye"
+  },
+  {
+    "id": "sl2-schrift-fugazone",
+    "art": "schrift",
+    "name": "Sport",
+    "datei": "schrift/FugazOne-Regular.ttf",
+    "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/fugazone-OFL.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/ofl/fugazone"
+  },
+  {
+    "id": "sl2-schrift-yellowtail",
+    "art": "schrift",
+    "name": "Yellowtail (Retro-Schwung)",
+    "datei": "schrift/Yellowtail-Regular.ttf",
+    "lizenz": "Apache License 2.0 (schrift/lizenzen/yellowtail-LICENSE.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/apache/yellowtail"
+  },
+  {
+    "id": "sl2-schrift-sniglet",
+    "art": "schrift",
+    "name": "Sniglet (Kinder)",
+    "datei": "schrift/Sniglet-ExtraBold.ttf",
+    "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/sniglet-OFL.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/ofl/sniglet"
+  },
+  {
+    "id": "sl2-schrift-bowlbyonesc",
+    "art": "schrift",
+    "name": "Bowlby (Plakat)",
+    "datei": "schrift/BowlbyOneSC-Regular.ttf",
+    "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/bowlbyonesc-OFL.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/ofl/bowlbyonesc"
+  },
+  {
+    "id": "sl2-schrift-rubikglitch",
+    "art": "schrift",
+    "name": "Glitch",
+    "datei": "schrift/RubikGlitch-Regular.ttf",
+    "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/rubikglitch-OFL.txt)",
+    "quelle": "https://github.com/google/fonts/tree/main/ofl/rubikglitch"
   }
 ]

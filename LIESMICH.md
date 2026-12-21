@@ -13,6 +13,8 @@ Den Prüf-Schlüssel (eine lange Zeile) steht nach dem ersten Unterschreiben in 
 - `sticker/`: 44 selbst gezeichnete Sticker (Schrift-Sticker, Sprechblasen, Pfeile, Herzen, Sterne, Rahmen …),
   erzeugt mit `tools/katalog/inhalte/sticker_zeichnen.py` aus dem App-Repo. Frei nutzbar.
   Die Schrift-Sticker nutzen freie Schriften (SIL Open Font License 1.1) aus der App.
+- `schrift/`: 16 freie Schriften aus github.com/google/fonts (SIL Open Font License 1.1 bzw. Apache 2.0,
+  Lizenztexte in `schrift/lizenzen/`). In der App unter Text → Schriften → „Geladen“ nutzbar.
 - `eintraege.json`: Liste aller Einträge (Quelle für die Liste).
 - `katalog.json` + `katalog.json.sig`: die unterschriebene Liste, die die App liest.
 
