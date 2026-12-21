@@ -311,7 +311,7 @@
     "id": "sl2-schrift-shrikhand",
     "art": "schrift",
     "name": "Schwungvoll",
-    "datei": "schrift/Shrikhand-Regular.ttf",
+    "datei": "schrift/shrikhand-regular.ttf",
     "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/shrikhand-OFL.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/ofl/shrikhand"
   },
@@ -319,7 +319,7 @@
     "id": "sl2-schrift-satisfy",
     "art": "schrift",
     "name": "Satisfy (Schreibschrift)",
-    "datei": "schrift/Satisfy-Regular.ttf",
+    "datei": "schrift/satisfy-regular.ttf",
     "lizenz": "Apache License 2.0 (schrift/lizenzen/satisfy-LICENSE.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/apache/satisfy"
   },
@@ -327,7 +327,7 @@
     "id": "sl2-schrift-sacramento",
     "art": "schrift",
     "name": "Sacramento (fein)",
-    "datei": "schrift/Sacramento-Regular.ttf",
+    "datei": "schrift/sacramento-regular.ttf",
     "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/sacramento-OFL.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/ofl/sacramento"
   },
@@ -335,7 +335,7 @@
     "id": "sl2-schrift-bungee",
     "art": "schrift",
     "name": "Bungee (Schild)",
-    "datei": "schrift/Bungee-Regular.ttf",
+    "datei": "schrift/bungee-regular.ttf",
     "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/bungee-OFL.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/ofl/bungee"
   },
@@ -343,7 +343,7 @@
     "id": "sl2-schrift-blackopsone",
     "art": "schrift",
     "name": "Schablone",
-    "datei": "schrift/BlackOpsOne-Regular.ttf",
+    "datei": "schrift/blackopsone-regular.ttf",
     "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/blackopsone-OFL.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/ofl/blackopsone"
   },
@@ -351,7 +351,7 @@
     "id": "sl2-schrift-kalam",
     "art": "schrift",
     "name": "Kalam (Handschrift)",
-    "datei": "schrift/Kalam-Bold.ttf",
+    "datei": "schrift/kalam-bold.ttf",
     "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/kalam-OFL.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/ofl/kalam"
   },
@@ -359,7 +359,7 @@
     "id": "sl2-schrift-gloriahallelujah",
     "art": "schrift",
     "name": "Kritzel",
-    "datei": "schrift/GloriaHallelujah.ttf",
+    "datei": "schrift/gloriahallelujah.ttf",
     "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/gloriahallelujah-OFL.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/ofl/gloriahallelujah"
   },
@@ -367,7 +367,7 @@
     "id": "sl2-schrift-specialelite",
     "art": "schrift",
     "name": "Alte Schreibmaschine",
-    "datei": "schrift/SpecialElite-Regular.ttf",
+    "datei": "schrift/specialelite-regular.ttf",
     "lizenz": "Apache License 2.0 (schrift/lizenzen/specialelite-LICENSE.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/apache/specialelite"
   },
@@ -375,7 +375,7 @@
     "id": "sl2-schrift-titanone",
     "art": "schrift",
     "name": "Titan (rund fett)",
-    "datei": "schrift/TitanOne-Regular.ttf",
+    "datei": "schrift/titanone-regular.ttf",
     "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/titanone-OFL.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/ofl/titanone"
   },
@@ -383,7 +383,7 @@
     "id": "sl2-schrift-audiowide",
     "art": "schrift",
     "name": "Zukunft",
-    "datei": "schrift/Audiowide-Regular.ttf",
+    "datei": "schrift/audiowide-regular.ttf",
     "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/audiowide-OFL.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/ofl/audiowide"
   },
@@ -391,7 +391,7 @@
     "id": "sl2-schrift-rye",
     "art": "schrift",
     "name": "Wilder Westen",
-    "datei": "schrift/Rye-Regular.ttf",
+    "datei": "schrift/rye-regular.ttf",
     "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/rye-OFL.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/ofl/rye"
   },
@@ -399,7 +399,7 @@
     "id": "sl2-schrift-fugazone",
     "art": "schrift",
     "name": "Sport",
-    "datei": "schrift/FugazOne-Regular.ttf",
+    "datei": "schrift/fugazone-regular.ttf",
     "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/fugazone-OFL.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/ofl/fugazone"
   },
@@ -407,7 +407,7 @@
     "id": "sl2-schrift-yellowtail",
     "art": "schrift",
     "name": "Yellowtail (Retro-Schwung)",
-    "datei": "schrift/Yellowtail-Regular.ttf",
+    "datei": "schrift/yellowtail-regular.ttf",
     "lizenz": "Apache License 2.0 (schrift/lizenzen/yellowtail-LICENSE.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/apache/yellowtail"
   },
@@ -415,7 +415,7 @@
     "id": "sl2-schrift-sniglet",
     "art": "schrift",
     "name": "Sniglet (Kinder)",
-    "datei": "schrift/Sniglet-ExtraBold.ttf",
+    "datei": "schrift/sniglet-extrabold.ttf",
     "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/sniglet-OFL.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/ofl/sniglet"
   },
@@ -423,7 +423,7 @@
     "id": "sl2-schrift-bowlbyonesc",
     "art": "schrift",
     "name": "Bowlby (Plakat)",
-    "datei": "schrift/BowlbyOneSC-Regular.ttf",
+    "datei": "schrift/bowlbyonesc-regular.ttf",
     "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/bowlbyonesc-OFL.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/ofl/bowlbyonesc"
   },
@@ -431,8 +431,173 @@
     "id": "sl2-schrift-rubikglitch",
     "art": "schrift",
     "name": "Glitch",
-    "datei": "schrift/RubikGlitch-Regular.ttf",
+    "datei": "schrift/rubikglitch-regular.ttf",
     "lizenz": "SIL Open Font License 1.1 (schrift/lizenzen/rubikglitch-OFL.txt)",
     "quelle": "https://github.com/google/fonts/tree/main/ofl/rubikglitch"
+  },
+  {
+    "id": "sl2-musik-50-over-the-speed-limit",
+    "art": "musik",
+    "name": "50 Over The Speed Limit",
+    "datei": "musik/50-over-the-speed-limit.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/power-pop/50-over-the-speed-limit/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "TANZ",
+    "dauer": 131
+  },
+  {
+    "id": "sl2-musik-dear-mr-super-computer",
+    "art": "musik",
+    "name": "Dear Mr Super Computer",
+    "datei": "musik/dear-mr-super-computer.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/power-pop/dear-mr-super-computer/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "TANZ",
+    "dauer": 140
+  },
+  {
+    "id": "sl2-musik-legends",
+    "art": "musik",
+    "name": "Legends",
+    "datei": "musik/legends.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/gamer-beats/legends/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "TANZ",
+    "dauer": 210
+  },
+  {
+    "id": "sl2-musik-transcendental-earth-people",
+    "art": "musik",
+    "name": "Transcendental Earth People",
+    "datei": "musik/transcendental-earth-people.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/power-pop/transcendental-earth-people/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "TANZ",
+    "dauer": 153
+  },
+  {
+    "id": "sl2-musik-day-dreams",
+    "art": "musik",
+    "name": "Day Dreams",
+    "datei": "musik/day-dreams.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/power-pop/day-dreams/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "FROH",
+    "dauer": 198
+  },
+  {
+    "id": "sl2-musik-tranquil-mindscape",
+    "art": "musik",
+    "name": "Tranquil Mindscape",
+    "datei": "musik/tranquil-mindscape.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/tranquil-mindscape-lofi-happy-reflection/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "FROH",
+    "dauer": 154
+  },
+  {
+    "id": "sl2-musik-walking-away",
+    "art": "musik",
+    "name": "Walking Away",
+    "datei": "musik/walking-away.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/walking-away-lofi-peaceful-motivating/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "FROH",
+    "dauer": 156
+  },
+  {
+    "id": "sl2-musik-summer-break",
+    "art": "musik",
+    "name": "Summer Break",
+    "datei": "musik/summer-break.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/summer-break-lofi-nostalgic-mp3/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "FROH",
+    "dauer": 174
+  },
+  {
+    "id": "sl2-musik-tokyo-sunset",
+    "art": "musik",
+    "name": "Tokyo Sunset",
+    "datei": "musik/tokyo-sunset.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/tokyo-sunset-lofi-peaceful-soft/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "RUHIG",
+    "dauer": 139
+  },
+  {
+    "id": "sl2-musik-spring-on-the-horizon",
+    "art": "musik",
+    "name": "Spring On The Horizon",
+    "datei": "musik/spring-on-the-horizon.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/background-music/spring-on-the-horizon/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "RUHIG",
+    "dauer": 92
+  },
+  {
+    "id": "sl2-musik-game-travel-1-piano",
+    "art": "musik",
+    "name": "Game Travel 1 (Piano)",
+    "datei": "musik/game-travel-1-piano.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/background-music/game-travel-1-piano/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "RUHIG",
+    "dauer": 117
+  },
+  {
+    "id": "sl2-musik-peaceful-drift",
+    "art": "musik",
+    "name": "Peaceful Drift",
+    "datei": "musik/peaceful-drift.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/peaceful-drift-lofi-nostalgic-calm/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "RUHIG",
+    "dauer": 128
+  },
+  {
+    "id": "sl2-musik-creepy-piano-1",
+    "art": "musik",
+    "name": "Creepy Piano 1",
+    "datei": "musik/creepy-piano-1.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/background-music/creepy-piano-1/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "SPANNEND",
+    "dauer": 137
+  },
+  {
+    "id": "sl2-musik-never-sleeping",
+    "art": "musik",
+    "name": "Never Sleeping",
+    "datei": "musik/never-sleeping.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/never-sleeping-lofi-dark-sad/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "SPANNEND",
+    "dauer": 185
+  },
+  {
+    "id": "sl2-musik-retro-soundtrack",
+    "art": "musik",
+    "name": "Retro Soundtrack",
+    "datei": "musik/retro-soundtrack.m4a",
+    "lizenz": "CC0 1.0",
+    "quelle": "https://freemusicarchive.org/music/holiznacc0/power-pop/retro-soundtrack/",
+    "kuenstler": "HoliznaCC0",
+    "stimmung": "SPANNEND",
+    "dauer": 158
   }
 ]
